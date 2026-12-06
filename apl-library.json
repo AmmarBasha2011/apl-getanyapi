@@ -1,0 +1,20 @@
+{
+  "name": "getanyapi",
+  "package": "getanyapi",
+  "version": "1.0.0",
+  "title": "مكتبة getanyapi — مكتبة getanyapi للغة APL للغة APL",
+  "description": "مكتبة getanyapi للغة APL. كلمات عربية للغة APL تلف حزمة getanyapi.",
+  "entry": "getanyapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "getanyapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "getanyapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-getanyapi"
+}
