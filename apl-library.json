@@ -3,7 +3,7 @@
  "package": "getanyapi",
  "version": "1.0.0",
  "title": "مكتبة getanyapi للغة APL",
- "description": "مكتبة getanyapi للغة APL. كلمات عربية للغة APL تلف حزمة getanyapi.",
+ "description": "استدعاء واجهات متعددة عبر AnyAPI بأسماء عربية: الحسابات والنتائج المكتشفة.",
  "entry": "getanyapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
